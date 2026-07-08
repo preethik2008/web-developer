@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Users</li>
+            <li>Products</li>
+            <li>Orders</li>
+            <li>Reports</li>
+            <li>Settings</li>
+            <li>Logout</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Admin Dashboard</h1>
+            <button>Add User</button>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>2,540</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p>845</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>₹3,45,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Products</h3>
+                <p>326</p>
+            </div>
+
+        </section>
+
+        <section class="table-container">
+
+            <h2>User Management</h2>
+
+            <table>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>John</td>
+                    <td>john@email.com</td>
+                    <td>Active</td>
+                    <td><button class="edit">Edit</button></td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Emma</td>
+                    <td>emma@email.com</td>
+                    <td>Inactive</td>
+                    <td><button class="edit">Edit</button></td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>David</td>
+                    <td>david@email.com</td>
+                    <td>Active</td>
+                    <td><button class="edit">Edit</button></td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

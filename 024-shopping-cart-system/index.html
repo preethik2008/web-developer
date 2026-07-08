@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🛒 Brown Shopping Cart</h1>
+</header>
+
+<div class="container">
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=31">
+            <h3>Wireless Mouse</h3>
+            <p>₹799</p>
+            <button onclick="addItem('Wireless Mouse',799)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=32">
+            <h3>Keyboard</h3>
+            <p>₹1,299</p>
+            <button onclick="addItem('Keyboard',1299)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=33">
+            <h3>Headphones</h3>
+            <p>₹2,499</p>
+            <button onclick="addItem('Headphones',2499)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+
+        <h2>Shopping Cart</h2>
+
+        <ul id="cartItems"></ul>
+
+        <h3>Total : ₹<span id="total">0</span></h3>
+
+        <button class="clear" onclick="clearCart()">Clear Cart</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

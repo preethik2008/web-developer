@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="settings-card">
+
+        <h2>Account Settings</h2>
+
+        <form id="settingsForm">
+
+            <div class="setting">
+                <label>Full Name</label>
+                <input type="text" value="Preethi K">
+            </div>
+
+            <div class="setting">
+                <label>Email</label>
+                <input type="email" value="preethi@example.com">
+            </div>
+
+            <div class="setting">
+                <label>Password</label>
+                <input type="password" value="12345678">
+            </div>
+
+            <div class="toggle">
+                <label>Email Notifications</label>
+                <input type="checkbox" checked>
+            </div>
+
+            <div class="toggle">
+                <label>SMS Notifications</label>
+                <input type="checkbox">
+            </div>
+
+            <div class="toggle">
+                <label>Dark Mode</label>
+                <input type="checkbox">
+            </div>
+
+            <button type="submit">Save Settings</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4E342E,#8D6E63,#D7CCC8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    transition:.4s;
+}
+
+.container{
+    width:90%;
+    max-width:600px;
+    background:#EFEBE9;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+h1{
+    color:#4E342E;
+    margin-bottom:20px;
+}
+
+p{
+    color:#5D4037;
+    line-height:1.6;
+}
+
+button{
+    margin:25px 0;
+    padding:12px 25px;
+    background:#6D4C41;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#4E342E;
+}
+
+.card{
+    background:#FFF8F5;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+/* Dark Mode */
+
+body.dark{
+    background:#121212;
+}
+
+body.dark .container{
+    background:#1E1E1E;
+}
+
+body.dark h1,
+body.dark h2{
+    color:#F5F5F5;
+}
+
+body.dark p{
+    color:#DDDDDD;
+}
+
+body.dark .card{
+    background:#2C2C2C;
+}
+
+body.dark button{
+    background:#8D6E63;
+}
+
+body.dark button:hover{
+    background:#A1887F;
+}

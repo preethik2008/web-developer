@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍 Brown Store - Checkout</h1>
+</header>
+
+<div class="container">
+
+    <div class="checkout-form">
+
+        <h2>Billing Details</h2>
+
+        <form id="checkoutForm">
+
+            <input type="text" id="name" placeholder="Full Name">
+
+            <input type="email" id="email" placeholder="Email Address">
+
+            <input type="text" id="phone" placeholder="Phone Number">
+
+            <textarea id="address" placeholder="Delivery Address"></textarea>
+
+            <select id="payment">
+                <option value="">Select Payment Method</option>
+                <option>Cash on Delivery</option>
+                <option>Credit Card</option>
+                <option>Debit Card</option>
+                <option>UPI</option>
+            </select>
+
+            <button type="submit">Place Order</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+    <div class="order-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="item">
+            <span>Wireless Headphones</span>
+            <span>₹2,499</span>
+        </div>
+
+        <div class="item">
+            <span>Bluetooth Speaker</span>
+            <span>₹1,899</span>
+        </div>
+
+        <div class="item">
+            <span>Delivery Charge</span>
+            <span>₹99</span>
+        </div>
+
+        <hr>
+
+        <div class="total">
+            <strong>Total</strong>
+            <strong>₹4,497</strong>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
